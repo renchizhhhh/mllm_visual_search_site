@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human-like attention? — Visual search in humans and MLLMs</title>
+<meta name="description" content="A psychophysical comparison of visual search in humans and multimodal LLMs. Try the experiment yourself, explore the dataset, and benchmark models.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>Human-like attention?</span>
+  </a>
+  <div class="nav-links">
+    <a href="#stimuli">Stimuli</a>
+    <a href="#findings">Findings</a>
+    <a href="#try">Try the task</a>
+    <a href="#dataset">Dataset</a>
+    <a href="#paper">Paper</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow">TU Delft · Psychophysics × Multimodal LLMs</p>
+    <h1>Do (M)LLMs search <em>visually</em> the way we do?</h1>
+    <p class="lede">
+      We gave 1,250 people and three multimodal LLMs the exact same task:
+      find one solid yellow square among up to 256 distractors.
+      The models learned <strong>what makes search hard</strong> — but they don't
+      search like humans do.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#try">Try it yourself</a>
+      <a class="btn btn-ghost" href="#findings">See the findings</a>
+    </div>
+    <p class="hero-hint">Every image on the right is a real stimulus from the study — 2D and 3D, all nine conditions, 64–256 items. The solid yellow square (or cube) is in there. Shuffle to feel how the conditions differ.</p>
+  </div>
+  <div class="hero-stage">
+    <img id="hero-img" alt="Example stimulus image from the visual-search dataset" draggable="false" hidden>
+    <canvas id="hero-canvas" width="880" height="560" aria-label="Live pop-out demo: a single yellow square among blue circles" hidden></canvas>
+    <span id="hero-tag" class="hero-tag" hidden></span>
+    <button id="hero-shuffle" class="chip-btn" type="button">Shuffle ↺</button>
+  </div>
+</header>
+
+<!-- ============ NUMBERS STRIP ============ -->
+<section class="strip">
+  <div class="stat"><span class="stat-n">1,250</span><span class="stat-l">human participants</span></div>
+  <div class="stat"><span class="stat-n">6,300</span><span class="stat-l">synthetic 2D &amp; 3D images</span></div>
+  <div class="stat"><span class="stat-n">9 × 7</span><span class="stat-l">conditions × set sizes (4–256)</span></div>
+  <div class="stat"><span class="stat-n">ρ = 0.91 · 0.82</span><span class="stat-l">human RT · human error rate vs. MLLM error rate</span></div>
+</section>
+
+<!-- ============ STIMULI ============ -->
+<section class="section" id="stimuli">
+  <h2><span class="sec-index">Stimuli</span>Nine conditions, two worlds</h2>
+  <p class="section-lede">
+    The task is always the same — is there a solid yellow square (2D) or cube (3D)? —
+    but the distractors change what kind of search it takes. From redundant feature
+    pop-out (C1) to a triple colour × shape × material conjunction (C9), each condition
+    exists in a matched 2D and Blender-rendered 3D version (top / bottom rows below;
+    64 items, target present).
+  </p>
+  <div id="conditions-grid" class="conditions-grid" aria-label="Example 2D and 3D stimuli for the nine search conditions"></div>
+</section>
+
+<!-- ============ FINDINGS ============ -->
+<section class="section" id="findings">
+  <h2><span class="sec-index">Findings</span>The parallel and the divergence</h2>
+  <div class="findings-grid">
+    <article class="card">
+      <h3>Feature search: both pop out</h3>
+      <p>When the target is unique in colour (C1, C2, C5), humans respond in ~0.8 s regardless of set size, and MLLM error rates stay under 5% — from 4 items all the way to 256. Statistical learning is enough to reproduce classic parallel search.</p>
+    </article>
+    <article class="card">
+      <h3>Conjunction search: both struggle</h3>
+      <p>When the target is only defined by <em>binding</em> colour + shape (+ material), human RTs climb past 4 s and MLLM error rates rise to 40–50% at the largest set sizes. What is effortful for people is error-prone for models (ρ = 0.82 across 18 conditions).</p>
+    </article>
+    <article class="card card-accent">
+      <h3>But the strategy diverges</h3>
+      <p>Humans trade speed for accuracy: slower but <em>more accurate</em> on target-absent trials. MLLMs instead collapse to a default — answering almost uniformly “present” in C8 and “absent” in C9-3D. They replicate the pattern of difficulty without an adaptive quitting rule.</p>
+    </article>
+  </div>
+  <h3 class="figures-h">Difficulty scales the same way…</h3>
+  <div class="figures-grid figures-3" aria-label="Result figures: search difficulty">
+    <figure class="paper-figure">
+      <img src="assets/figures/human_response_time.png" alt="Human response time by condition and set size" loading="lazy">
+      <figcaption>Human RT: flat for feature search, climbing steeply with set size for conjunctions</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <img src="assets/figures/human_error_rate.png" alt="Human error rate by condition and set size" loading="lazy">
+      <figcaption>Human error rates stay low where search is parallel, rise where it is serial</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <img src="assets/figures/llm_error_rate.png" alt="MLLM error rate by condition and set size" loading="lazy">
+      <figcaption>MLLM error rates mirror human difficulty: near-zero on pop-out, up to 40–50% on conjunctions</figcaption>
+    </figure>
+  </div>
+  <h3 class="figures-h">…but the target-absent strategy diverges</h3>
+  <div class="figures-grid figures-2 figures-divergence" aria-label="Result figures: target-absent versus target-present">
+    <figure class="paper-figure">
+      <img src="assets/figures/human_absent_vs_present.png" alt="Human target-absent vs target-present performance" width="1600" height="902" loading="eager">
+      <figcaption>Humans trade speed for accuracy: slower but more accurate when the target is absent — an adaptive quitting rule</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <img src="assets/figures/llm_absent_vs_present.png" alt="MLLM target-absent vs target-present performance" width="771" height="900" loading="eager">
+      <figcaption>MLLMs collapse to a default answer instead — almost uniformly “present” in C8, “absent” in C9-3D</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ EXPERIMENT ============ -->
+<section class="section section-dark" id="try">
+  <h2><span class="sec-index">Try the task</span>Run the experiment on yourself</h2>
+  <p class="section-lede">
+    The same trial structure our participants saw: fixation cross → stimulus → respond
+    <kbd>A</kbd> absent / <kbd>P</kbd> present. Your response times and error rates are computed
+    per condition and compared against the human and MLLM results from the paper.
+    Nothing leaves your browser.
+  </p>
+  <p class="small section-lede">
+    The original experiment was administered on Qualtrics with the full
+    6,300-image stimulus set. This self-run version uses the representative subset
+    hosted with this site and is meant as a demonstration, not a replication.
+    Correctness feedback is optional here; it was not shown during the experiment.
+  </p>
+
+  <div class="setup" id="setup-panel">
+    <div class="setup-primary">
+      <label class="trial-total">Total trials
+        <input type="number" id="opt-trials" value="10" min="1" max="100" step="1">
+        <span class="small">Each trial is sampled from a random condition by default.</span>
+      </label>
+      <label class="toggle-row">
+        <input type="checkbox" id="opt-feedback">
+        <span>
+          <strong>Show correctness feedback</strong>
+          <span class="small">Off matches the experiment.</span>
+        </span>
+      </label>
+    </div>
+    <details class="advanced-options">
+      <summary>Advanced settings</summary>
+      <div class="setup-grid">
+        <fieldset>
+          <legend>Stimulus pool</legend>
+          <div class="row-label">Dimension
+            <div class="choice-grid choice-grid-compact">
+              <label class="choice-pill"><input type="radio" name="opt-dim" value="2D" checked><span>2D</span></label>
+              <label class="choice-pill"><input type="radio" name="opt-dim" value="3D"><span>3D</span></label>
+            </div>
+          </div>
+          <div class="row-label">Conditions
+            <div class="choice-grid choice-grid-conditions">
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C1" checked><span>C1 pop-out</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C2" checked><span>C2 colour</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C3" checked><span>C3 shape</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C4" checked><span>C4 material</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C5" checked><span>C5 colour het.</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C6" checked><span>C6 shape het.</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C7" checked><span>C7 conjunction</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C8" checked><span>C8 + heterogeneity</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-cond" value="C9" checked><span>C9 triple</span></label>
+            </div>
+          </div>
+          <div class="row-label">Set sizes
+            <div class="choice-grid choice-grid-compact">
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="4" checked><span>4</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="8" checked><span>8</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="16" checked><span>16</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="32" checked><span>32</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="64" checked><span>64</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="128" checked><span>128</span></label>
+              <label class="choice-pill"><input type="checkbox" name="opt-set" value="256" checked><span>256</span></label>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+    </details>
+    <div class="setup-actions">
+      <button class="btn btn-primary" id="start-btn" type="button">Start experiment</button>
+      <button class="btn btn-ghost" id="fs-btn" type="button">Start in fullscreen</button>
+    </div>
+  </div>
+
+  <!-- Experiment stage: sized to ALWAYS fit the full 16:9 image on screen -->
+  <div class="exp-overlay" id="exp-overlay" hidden>
+    <div class="exp-topbar">
+      <span id="exp-progress" class="mono">trial 1 / 24</span>
+      <span id="exp-instruction">Solid yellow square: press <kbd>A</kbd> for absent or <kbd>P</kbd> for present</span>
+      <button class="chip-btn" id="exp-quit" type="button">Quit ✕</button>
+    </div>
+    <div class="exp-stage" id="exp-stage">
+      <div class="fixation" id="fixation" hidden>+</div>
+      <img id="stim-img" alt="" draggable="false" hidden>
+      <canvas id="stim-canvas" width="1920" height="1080" hidden></canvas>
+      <div class="feedback" id="feedback" hidden></div>
+    </div>
+    <div class="exp-buttons">
+      <button class="btn resp-btn" data-resp="absent" type="button">Absent (A)</button>
+      <button class="btn resp-btn" data-resp="present" type="button">Present (P)</button>
+    </div>
+  </div>
+
+  <div class="results" id="results-panel" hidden>
+    <h3>Your results</h3>
+    <div id="results-table"></div>
+    <div class="results-compare">
+      <h4>How you compare</h4>
+      <p class="small">Human reference values are computed from the trial-level data for the selected dimension, averaged across all set sizes after the paper's RT filtering rule. MLLM values are approximate means read from Figure 5.</p>
+      <div id="compare-table"></div>
+    </div>
+    <div class="setup-actions">
+      <button class="btn btn-primary" id="download-csv" type="button">Download my trials (CSV)</button>
+      <button class="btn btn-ghost" id="restart-btn" type="button">Run again</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DATASET / BENCHMARK ============ -->
+<section class="section" id="dataset">
+  <h2><span class="sec-index">Dataset &amp; benchmark</span>Benchmark your own model</h2>
+  <div class="two-col">
+    <div>
+      <p>The stimulus set contains <strong>6,300 images</strong>: 9 conditions × 7 set sizes (4–256) × target present/absent × 25 randomized versions, in matched 2D and 3D branches. 3D scenes are Blender-rendered on the CLEVR framework with perspective, shadows and partial occlusion. Every image ships with ground-truth labels and target coordinates.</p>
+      <p>To evaluate an MLLM, query each image with the fixed prompt below (10 repetitions at temperature 0 in the paper) and score the binary output against the labels:</p>
+      <pre class="prompt-block">In this task, you will search for a solid yellow {square|cube}
+without any texture on its face in an image.
+{variations}
+Solid yellow {square|cube}: Output 0 for absent or 1 for present.</pre>
+    </div>
+    <div>
+      <h3 class="mono-h">Get the data &amp; code</h3>
+      <ol class="steps">
+        <li><strong>Generation code</strong> — the full stimulus pipeline (2D and Blender/CLEVR 3D) is at
+          <a href="https://github.com/renchizhhhh/MLLM-Visual-Search">github.com/renchizhhhh/MLLM-Visual-Search</a>;
+          regenerate the 6,300-image set or make variations of your own.</li>
+        <li><strong>Full dataset download</strong> — <a href="#" id="dataset-link">coming soon</a>.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAPER ============ -->
+<section class="section section-paper" id="paper">
+  <h2><span class="sec-index">Paper</span>Read the study</h2>
+  <div class="cite-card">
+    <p class="cite-title">Human-like attention? A psychophysical comparison of visual search in humans and MLLMs</p>
+    <p class="cite-authors">R. Zhang, J. C. F. de Winter, D. Dodou, H. Seyffert, Y. B. Eisma</p>
+    <p class="cite-venue">Faculty of Mechanical Engineering, Delft University of Technology · 2026</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#" id="pdf-link">PDF ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/renchizhhhh/MLLM-Visual-Search" id="repo-link">Code &amp; dataset ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Delft University of Technology · Contact: j.c.f.dewinter@tudelft.nl</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

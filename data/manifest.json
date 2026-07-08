@@ -1,0 +1,4038 @@
+{
+ "version": 1,
+ "n_images": 504,
+ "images": [
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level1/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level1/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level2/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level2/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level3/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level3/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level4/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level4/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level5/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level5/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level6/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level6/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level7/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level7/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level8/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level8/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/2D/level9/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "2D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/2D/level9/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level1/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C1",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level1/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level2/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C2",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level2/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level3/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C3",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level3/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level4/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C4",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level4/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level5/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C5",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level5/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level6/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C6",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level6/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level7/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C7",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level7/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level8/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C8",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level8/shapes_n8_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n128_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n128_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n128_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 128,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n128_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n16_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n16_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n16_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 16,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n16_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n256_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n256_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n256_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 256,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n256_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n32_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n32_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n32_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 32,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n32_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n4_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n4_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n4_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 4,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n4_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n64_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n64_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n64_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 64,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n64_targetpresent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": false,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n8_targetabsent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": false,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n8_targetabsent_v2.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": true,
+   "version": 1,
+   "path": "images/3D/level9/shapes_n8_targetpresent_v1.jpg"
+  },
+  {
+   "dim": "3D",
+   "cond": "C9",
+   "set_size": 8,
+   "present": true,
+   "version": 2,
+   "path": "images/3D/level9/shapes_n8_targetpresent_v2.jpg"
+  }
+ ]
+}
